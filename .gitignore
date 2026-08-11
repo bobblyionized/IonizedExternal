@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
+*.exe
+*.new
+_ionized_update.bat
+xeno_bin/
+native/
